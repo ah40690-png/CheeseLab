@@ -1,0 +1,3 @@
+Total cheeses: 1042
+Pasteurized cheeses: 0
+Raw milk cheeses: 0
